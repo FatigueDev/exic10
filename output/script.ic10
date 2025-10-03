@@ -1,0 +1,11 @@
+# TestScript
+main:
+jal my_function
+j main
+my_function:
+move r0 ra
+add r15 r15 1
+jal do_something
+j r0
+do_something:
+j ra
